@@ -91,7 +91,7 @@ As an object approaches the sensor, the system changes the LED indicator and use
 | Negative | GND             |
 ## Final Build
 
-![Completed Arduino Parking Sensor](images/final_project.jpg)
+![Completed Arduino Parking Sensor](images/finishedproject_jpeg)
 
 ## Testing and Results
 
