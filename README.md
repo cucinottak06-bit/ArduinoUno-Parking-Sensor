@@ -120,9 +120,8 @@ Testing confirmed that the system could detect changes in object distance and pr
 
 ## Project Files
 
-- parking_sensor.ino - Arduino source code
-- images/final_project.jpg - Photo of the completed project
-- images/schematic.png - Circuit schematic
+- [Arduino Source Code](parking_sensor.ino)
+- [Completed Prototype](IMG_0637.jpeg)
 
 ## Credits
 
