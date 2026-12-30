@@ -46,10 +46,49 @@ The LEDs provide an additional visual warning:
 
 As an object approaches the sensor, the system changes the LED indicator and uses the buzzer to warn the user.
 
-## Schematic
+## Wiring Connections
 
-![Parking Sensor Schematic](images/schematic.png)
+### HC-SR04 Ultrasonic Sensor
 
+| Sensor Pin | Arduino Uno Pin |
+|------------|-----------------|
+| VCC        | 5V              |
+| TRIG       | D9              |
+| ECHO       | D10             |
+| GND        | GND             |
+
+### LED Indicators
+
+| LED Color | Arduino Uno Pin | Series Resistor |
+|-----------|-----------------|-----------------|
+| Green     | D3              | 220 Ω           |
+| Yellow    | D2              | 220 Ω           |
+| Red       | D13             | 220 Ω           |
+
+### 16x2 LCD Display
+
+| LCD Pin | Function | Connection |
+|---------|----------|------------|
+| 1       | VSS      | GND        |
+| 2       | VDD      | 5V         |
+| 3       | V0       | Potentiometer wiper |
+| 4       | RS       | D12        |
+| 5       | R/W      | GND        |
+| 6       | Enable   | D11        |
+| 7–10    | D0–D3    | Not connected |
+| 11      | D4       | D7         |
+| 12      | D5       | D6         |
+| 13      | D6       | D5         |
+| 14      | D7       | D4         |
+| 15      | LED+     | 5V through 220 Ω resistor |
+| 16      | LED−     | GND        |
+
+### Buzzer
+
+| Terminal | Arduino Uno Pin |
+|----------|-----------------|
+| Positive | D8              |
+| Negative | GND             |
 ## Final Build
 
 ![Completed Arduino Parking Sensor](images/final_project.jpg)
